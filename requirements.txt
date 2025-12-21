@@ -1,0 +1,10 @@
+pyspark==3.5.0
+pandas>=2.0.0
+numpy>=1.24.0
+pymongo>=4.0.0
+streamlit>=1.30.0
+plotly>=5.18.0
+bcrypt>=4.0.0      # Mã hóa mật khẩu người dùng
+faker>=20.0.0      # Giả lập dữ liệu hàng triệu người dùng
+requests>=2.31.0   # Hỗ trợ Crawler và gọi API
+diagrams>=0.23.0   # Vẽ sơ đồ kiến trúc hệ thống bằng code
