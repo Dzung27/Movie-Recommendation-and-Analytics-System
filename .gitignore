@@ -1,0 +1,40 @@
+1. File hệ thống & Môi trường ảo
+
+pycache/
+*.py[cod]
+venv/
+.env
+.vscode/
+.idea/
+
+2. Dữ liệu Lớn & File Tạm (KHÔNG ĐẨY LÊN GIT)
+
+Folder ảnh posters rất nặng, đẩy lên sẽ bị lỗi hoặc rất lâu
+
+data/bronze/posters/
+*.jpg
+*.png
+
+File dữ liệu Parquet/Checkpoint của Spark
+
+*.parquet
+speed_layer/checkpoints/
+stream_checkpoint/
+
+File Input tạm thời của Streaming
+
+stream_input/
+*.json
+
+NGOẠI TRỪ: Giữ lại file dữ liệu gốc quan trọng (nếu < 100MB)
+
+!data/bronze/movies_crawled.json
+!data/bronze/movies_verified.json
+
+3. Thư viện Hadoop (Script sẽ tự tải lại, ko cần đẩy lên)
+
+hadoop_libs/
+
+4. Docker Data (Dữ liệu database)
+
+mongo_data/
